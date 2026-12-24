@@ -123,6 +123,6 @@ I'm a **Computer Engineering graduate** and **Flutter developer** who builds mul
 ---
 
 <div align="center">
-  <sub>Building one useful app at a time.</sub><br/>
+  <sub>Building one useful app at a time for both android and ios.</sub><br/>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:2563EB&height=100&section=footer" width="100%"/>
 </div>
