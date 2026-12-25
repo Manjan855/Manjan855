@@ -72,7 +72,7 @@ I'm a **Computer Engineering graduate** and **Flutter developer** who builds mul
     </td>
     <td width="50%" valign="top">
       <h3>🚌 <a href="https://github.com/Manjan855/driverapp">SafeRide Nepal: Driver App</a></h3>
-      <b>Real-time GPS school bus tracking</b><br/><br/>
+      <b>Real-time GPS school bus tracking where live location  is shown</b><br/><br/>
       Driver-facing app with live location sync, trip alerts and secure authentication.<br/><br/>
       <sub><code>Flutter</code> · <code>Riverpod</code> · <code>flutter_map</code> · <code>socket_io_client</code></sub>
     </td>
